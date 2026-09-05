@@ -5,7 +5,7 @@
 ![dependencies](https://img.shields.io/badge/dependencies-0-blue)
 [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
-**Your paid access should come from a verified Stripe webhook, not from the success page.**
+Paid access in your app should come from a verified Stripe webhook, not from the success page. This tool checks that.
 
 `stripe-webhook-audit` scans a project and tells you where the payment flow can be bypassed or silently break. It is built for the Next.js / Supabase / Express code that Lovable, Bolt, Cursor and v0 generate, and works on any JavaScript, TypeScript or Python codebase.
 
@@ -146,9 +146,9 @@ npm test
 
 Tests use the built-in Node test runner and realistic fixtures in `test/fixtures`.
 
-## Need a hand?
+## Contact
 
-If the audit finds something and you would rather have it fixed for you, reach out on X: [@rivesandev](https://x.com/rivesandev).
+If it finds something and you'd rather have someone fix it, I'm on X: [@rivesandev](https://x.com/rivesandev).
 
 ## License
 

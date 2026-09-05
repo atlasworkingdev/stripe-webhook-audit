@@ -38,7 +38,7 @@ export function formatText(result, { color = useColor(process.stdout) } = {}) {
   }
 
   if (result.findings.length === 0) {
-    lines.push(c.green('✔ No issues found. Paid access looks driven by a verified webhook.'));
+    lines.push(c.green('No issues found. Paid access looks driven by a verified webhook.'));
     return lines.join('\n');
   }
 
